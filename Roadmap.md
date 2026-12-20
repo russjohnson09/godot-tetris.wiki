@@ -8,3 +8,7 @@ For asset sharing godot doesn't allow anything outside their main directory but 
 klondike seed card draw.
 
 1 draw vs 3 draw
+
+
+
+https://www.pishop.us/product/game-hat-for-raspberry-pi/
