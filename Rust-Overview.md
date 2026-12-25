@@ -9,7 +9,7 @@ for agent/human orientation see
 
 ## One workspace per project
 
-`rust/` holds ~46 independent Cargo workspaces — there is **no**
+`rust/` holds over 45 independent Cargo workspaces — there is **no**
 shared `rust/Cargo.toml`. Every project roots its own workspace at
 `rust/<name>/Cargo.toml` with its own `Cargo.lock`, `target/`
 directory, and `[workspace.lints]` table:
@@ -25,7 +25,7 @@ rust/<name>/
 The workspaces were split on purpose so each project's dependency tree
 resolves independently; see
 [REDUCE_DUPLICATE_DEPS.MD](https://github.com/russjohnson09/godot-tetris/blob/dev/docs/REDUCE_DUPLICATE_DEPS.MD).
-Side effect: ~46 `target/` directories can exceed 100 GB — reclaim
+Side effect: ~48 `target/` directories can exceed 100 GB — reclaim
 with `./build-scripts/cargo-clean-all.sh` (`--dry-run` previews sizes).
 
 A few `*_godot` crates are deliberately **excluded** from the game

@@ -1,7 +1,7 @@
 Welcome to the godot-tetris wiki!
 
 This is a monorepo of small games and tools: Godot 4 projects under
-`godot/` and ~46 independent Rust workspaces under `rust/`. Most games
+`godot/` and over 45 independent Rust workspaces under `rust/`. Most games
 follow a core + front-end split — a display-independent Rust `core`
 crate owns the rules and state, and a ggez app, Godot GDExtension,
 egui GUI, or terminal UI renders it.

@@ -38,7 +38,7 @@ point at.
 | `rust/crt_warp_shader` | `godot/crt_warp_shader` | `CrtWarpShader.gdextension` |
 | `rust/tv_static_shader` | `godot/tv_static_shader` | `TvStaticShader.gdextension` |
 | `rust/example_godot_extension` | `godot/example_extension` | `ExampleGodotExtension.gdextension` |
-| `rust/soundboard/soundboard_godot` | `godot/othello` (see its README) | `rust/soundboard/SoundboardGodot.gdextension` |
+| `rust/soundboard/soundboard_godot` | not currently wired into a `godot/` project (the `soundboard` crate is linked directly into `othello_godot` instead) | `rust/soundboard/SoundboardGodot.gdextension` |
 
 ## House conventions
 
