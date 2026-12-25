@@ -29,7 +29,7 @@ cargo build --manifest-path rust/<game>/<name>_godot/Cargo.toml
 
 ## Layout reminders
 
-- ~46 workspaces → pass `--manifest-path` per project; there is no
+- Over 45 workspaces → pass `--manifest-path` per project; there is no
   shared `rust/Cargo.toml`.
 - Some `*_godot` crates are their own workspace even though they sit
   inside a game dir (e.g. `rust/chess/chess_godot`) — use the nearest
